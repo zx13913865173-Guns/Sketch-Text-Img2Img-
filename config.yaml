@@ -1,0 +1,34 @@
+project:
+  name: sketch-text-img2img-repro
+  seed: 42
+
+paths:
+  data_dir: data
+  results_dir: results
+  figures_dir: figures
+
+data_files:
+  main_ratings: main_ratings.csv
+  clip_audit: clip_audit.csv
+  ablation_condition_level: ablation_condition_level.csv
+  multitask: multitask.csv
+
+bootstrap:
+  n_resamples: 10000
+  lower_percentile: 2.5
+  upper_percentile: 97.5
+
+conditions:
+  - Text-Only
+  - Sketch-Loop
+
+dimensions:
+  - creativity
+  - visual_impact
+  - task_fit
+  - spatial_composition_accuracy
+  - concept_clarity
+
+figures:
+  dpi: 600
+  aspect_ratio: "16:9"
